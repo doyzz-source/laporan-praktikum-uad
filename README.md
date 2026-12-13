@@ -10,19 +10,19 @@ Contoh di bawah adalah laporan nyata hasil generate dengan skill ini: Laporan Pr
 
 ### Sampul
 
-![Contoh sampul Laporan Praktikum Struktur Data materi Array Statis](docs/images/contoh-sampul.png)
+![Contoh sampul Laporan Praktikum Struktur Data materi Array Statis](docs/images/contoh-struktur-data-sampul.png)
 
 ### Hasil Praktikum dan Hasil Eksekusi
 
-![Contoh isi laporan: penjelasan program, hasil eksekusi program array statis, dan awal pembahasan Quiz](docs/images/contoh-isi.png)
+![Contoh isi laporan: penjelasan program, hasil eksekusi program array statis, dan awal pembahasan Quiz](docs/images/contoh-struktur-data-hasil.png)
 
 ### Post Test Sebelum Perbaikan dan Analisis Error
 
-![Contoh Post Test: ulasan praktikum, kode sebelum perbaikan, dan analisis error beserta penyebabnya](docs/images/contoh-post-test.png)
+![Contoh Post Test: ulasan praktikum, kode sebelum perbaikan, dan analisis error beserta penyebabnya](docs/images/contoh-struktur-data-post-test.png)
 
 ### Output Sesudah Perbaikan
 
-![Contoh output program Post Test sesudah perbaikan dan ulasan Post Test](docs/images/contoh-output-perbaikan.png)
+![Contoh output program Post Test sesudah perbaikan dan ulasan Post Test](docs/images/contoh-struktur-data-output.png)
 
 ## Fitur
 
