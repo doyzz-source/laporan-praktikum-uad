@@ -29,6 +29,7 @@ Contoh di bawah dihasilkan dari `references/contoh/spesifikasi.json` dengan skri
 - Istilah asing dicetak miring dengan tanda `*...*`.
 - Aturan isi yang ketat: tidak mengarang hasil, angka, keluaran program, atau jawaban soal. Data yang belum ada ditulis "Belum ada data".
 - Quiz dibahas setelah penjelasan laporan selesai bila bahannya ada; Ulasan Praktikum dibuat di bagian hasil dan di *Post Test*.
+- Program *Post Test* yang belum selesai atau error tidak langsung diperbaiki: agen bertanya dulu kepada pengguna apakah program itu mau diselesaikan. Bila pengguna setuju, laporan menampilkan versi sebelum perbaikan (bahan asli apa adanya) dan setelah perbaikan, lengkap dengan analisis error (bagian program yang error, penyebabnya, dan perbaikan yang dilakukan) serta output nyata program setelah diperbaiki.
 
 ## Cara Pakai sebagai Skill AI
 

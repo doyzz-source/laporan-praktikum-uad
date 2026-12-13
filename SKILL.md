@@ -29,6 +29,21 @@ Identitas bawaan pengguna: **Damar Ardiansyah Saputra, NIM 2500018253**, Program
 - **Ulasan Praktikum** di akhir bagian Hasil: 1 sampai 3 paragraf tentang apa yang dipelajari dan temuan penting, berdasarkan hasil nyata.
 - Bahasa Indonesia baku, kalimat pasif dan objektif. Hindari kalimat klise pembuka seperti "di era globalisasi".
 
+## Program Post Test yang belum selesai atau error
+
+Kalau program *Post Test* dari pengguna belum selesai, belum bisa dijalankan, keluarannya salah, atau terlihat hampir jadi (dari kode, foto, maupun tangkapan layar), ikuti urutan ini:
+
+1. **Tanyakan dulu kepada pengguna** apakah program itu mau diselesaikan atau diperbaiki oleh agen. Jangan langsung memperbaiki, mengganti, atau menulis ulang program pengguna tanpa persetujuannya.
+2. **Kalau pengguna setuju**, bagian *Post Test* di laporan wajib menampilkan dua versi secara berurutan:
+   - **Sebelum perbaikan:** kode, foto, dan tangkapan layar asli dari pengguna, dimasukkan apa adanya tanpa diubah.
+   - **Setelah perbaikan:** kode hasil perbaikan agen, ditampilkan sesudah versi aslinya supaya perubahan yang dilakukan terlihat.
+3. Di antara kedua versi itu, agen wajib memberi tahu dan menuliskan **analisis error**:
+   - bagian program mana yang error atau belum selesai (sebutkan baris, fungsi, atau perintahnya),
+   - apa penyebab errornya,
+   - perbaikan apa yang dilakukan pada bagian tersebut.
+4. Sesudah kode hasil perbaikan, tampilkan **output perbaikan**: keluaran nyata program setelah diperbaiki, dari hasil eksekusi yang benar-benar dijalankan atau tangkapan layar nyata dari pengguna. Jangan mengarang output dan jangan membuat tangkapan layar palsu. Kalau program hasil perbaikan belum bisa dijalankan atau outputnya belum ada, tulis "Belum ada data" dan sampaikan kepada pengguna bagian itu masih perlu dilengkapi.
+5. **Kalau pengguna tidak setuju** programnya diperbaiki, masukkan program apa adanya, tuliskan bahwa program belum selesai, dan jangan mengarang kelanjutan kode maupun outputnya.
+
 ## Format spesifikasi JSON
 
 Contoh lengkap yang bisa dijalankan: `references/contoh/spesifikasi.json`.

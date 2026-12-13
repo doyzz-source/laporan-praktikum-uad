@@ -12,7 +12,11 @@ Aturan:
 - Jangan mengarang hasil, angka, keluaran program, atau jawaban soal. Semuanya harus dari bahan yang kukirim. Kalau data tidak ada, tulis "Belum ada data" dan tanyakan padaku.
 - Jangan membuat tangkapan layar atau keluaran program palsu.
 -Jika ada Quiz kerjakan pembahasannya setelah penjelasan laprak selesai,jika tidak ada tinggalkan jangan buat QUIZ nya.
--jika kamu mendapati foto , tangakapan layar, kode  program postest yang belum siap atau program hampir jadi, tanyakan kepada saya jika ingin menyelesaikannya. foto , tangkapan layar , kode program yang lama  tetap masukkan kedalam laporan sebelum dan sesudah perbaikan kode program. 
+- Jika program post test belum selesai, belum bisa dijalankan, keluarannya salah, atau hampir jadi (dari kode, foto, maupun tangkapan layar), tanyakan dulu kepadaku apakah program itu mau kamu selesaikan atau perbaiki. Jangan langsung memperbaiki atau menulis ulang programku tanpa persetujuanku.
+- Jika aku setuju, di laporan tampilkan dua versi berurutan: sebelum perbaikan (kode, foto, dan tangkapan layar asliku apa adanya) dan setelah perbaikan (kode hasil perbaikanmu).
+- Beri tahu aku dan tuliskan di laporan analisis errornya: bagian program mana yang error atau belum selesai (baris, fungsi, atau perintahnya), apa penyebab errornya, dan perbaikan apa yang kamu lakukan.
+- Setelah kode hasil perbaikan, tampilkan output perbaikannya dari hasil eksekusi yang benar-benar dijalankan. Jangan mengarang output dan jangan membuat tangkapan layar palsu. Kalau outputnya belum ada, tulis "Belum ada data".
+- Jika aku tidak setuju programnya diperbaiki, masukkan program apa adanya dan tuliskan bahwa program belum selesai, tanpa mengarang kelanjutan kode maupun outputnya.
 -buat ulasan praktikum pada bagian laprak dan postest
 - Gunakan bahasa Indonesia baku, objektif, tanpa kalimat klise ala AI.
 - Untuk jenis laporan lain selain praktikum (makalah, PKL, tugas proyek), tanyakan dulu format dan ketentuan dari dosen sebelum menulis.
