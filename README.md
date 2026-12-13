@@ -1,2 +1,82 @@
-# laporan-praktikum-uad
-Skill AI untuk membuat laporan praktikum Informatika Universitas Ahmad Dahlan (UAD) format .docx sesuai template resmi, dari foto, tangkapan layar, kode, ZIP, serta soal Pre Test dan Post Test.
+# Laporan Praktikum UAD
+
+Skill AI untuk membuat laporan praktikum Informatika Universitas Ahmad Dahlan (UAD) dalam format `.docx`, mengikuti template dan aturan format laporan praktikum UAD.
+
+Bahan yang bisa diolah: foto, tangkapan layar, file kode, ZIP, serta soal dan jawaban *Pre Test* dan *Post Test*. Hasilnya laporan Word yang siap diperiksa dan dikumpulkan, lengkap dengan sampul, penomoran gambar/tabel/kode program, dan Ulasan Praktikum.
+
+## Hasil Generate
+
+Contoh di bawah dihasilkan dari `references/contoh/spesifikasi.json` dengan skrip di repo ini. File hasilnya ada di [`contoh/hasil/Contoh_Laporan_Praktikum_UAD.docx`](contoh/hasil/Contoh_Laporan_Praktikum_UAD.docx) dan versi PDF-nya di [`contoh/hasil/Contoh_Laporan_Praktikum_UAD.pdf`](contoh/hasil/Contoh_Laporan_Praktikum_UAD.pdf).
+
+### Sampul
+
+![Contoh sampul laporan praktikum UAD](docs/images/contoh-sampul.png)
+
+### Pre Test dan Hasil Praktikum
+
+![Contoh isi laporan: Pre Test, kode program, dan gambar hasil eksekusi](docs/images/contoh-isi.png)
+
+### Tabel, Ulasan Praktikum, dan Post Test
+
+![Contoh tabel hasil pengujian, Ulasan Praktikum, dan Post Test](docs/images/contoh-post-test.png)
+
+## Fitur
+
+- Sampul otomatis: mata praktikum, judul pertemuan, hari/tanggal/sesi, logo UAD, nama dan NIM, program studi, fakultas, universitas, dan tahun.
+- Struktur laporan: I. *Pre Test*, II. Hasil Praktikum (diakhiri Ulasan Praktikum), III. *Post Test*.
+- Penomoran otomatis gambar, tabel, dan kode program (misalnya Gambar 2.1, Tabel 2.1, Kode Program 2.1) lewat rujukan `{gambar:id}`, `{tabel:id}`, dan `{kode:id}` di teks.
+- Kode program dalam bingkai dengan nomor baris, huruf Courier New 10.
+- Istilah asing dicetak miring dengan tanda `*...*`.
+- Aturan isi yang ketat: tidak mengarang hasil, angka, keluaran program, atau jawaban soal. Data yang belum ada ditulis "Belum ada data".
+- Quiz dibahas setelah penjelasan laporan selesai bila bahannya ada; Ulasan Praktikum dibuat di bagian hasil dan di *Post Test*.
+
+## Cara Pakai sebagai Skill AI
+
+1. Pasang folder repo ini sebagai skill pada agen AI yang mendukung format `SKILL.md` (misalnya Muse, Claude Code, atau Codex), atau unggah ZIP repo ini ke menu Skill Add.
+2. Kirim bahan praktikum: foto, tangkapan layar, file kode, ZIP, soal dan jawaban *Pre Test*/*Post Test*.
+3. Sebutkan mata praktikum, judul pertemuan, serta hari, tanggal, dan sesi.
+4. Agen menyusun spesifikasi JSON, menjalankan skrip pembuat laporan, memeriksa tampilannya, lalu mengirim file `.docx` (PDF bila diminta).
+
+Instruksi peran untuk agen ada di [`instructions.txt`](instructions.txt), dan aturan lengkap skill ada di [`SKILL.md`](SKILL.md).
+
+## Cara Pakai Manual (Skrip Python)
+
+Butuh Python 3 dengan `python-docx` dan `Pillow`:
+
+```bash
+pip install python-docx pillow
+```
+
+Buat file spesifikasi JSON (contoh lengkap: [`references/contoh/spesifikasi.json`](references/contoh/spesifikasi.json)), lalu jalankan:
+
+```bash
+python3 scripts/buat_laporan.py references/contoh/spesifikasi.json Contoh_Laporan.docx
+```
+
+Path gambar di JSON relatif terhadap lokasi file JSON. Opsi tambahan: `spasi_isi` (bawaan 1,5), `prodi`, `fakultas`, `universitas`, dan `logo`.
+
+## Struktur Repo
+
+```text
+laporan-praktikum-uad/
+├── SKILL.md                  # aturan dan alur kerja skill
+├── instructions.txt          # instruksi peran untuk agen AI
+├── assets/
+│   ├── logo.jpg              # logo Universitas Ahmad Dahlan
+│   └── Template_Laporan_Praktikum_UAD.docx
+├── references/
+│   ├── aturan-format.md      # ringkasan aturan format
+│   └── contoh/
+│       ├── spesifikasi.json  # contoh spesifikasi yang bisa dijalankan
+│       └── ss1.png           # contoh tangkapan layar hasil eksekusi
+├── scripts/
+│   └── buat_laporan.py       # skrip pembuat laporan .docx
+├── contoh/hasil/             # contoh hasil generate (.docx dan .pdf)
+└── docs/images/              # foto pratinjau hasil generate untuk README
+```
+
+## Catatan Format
+
+- Kertas A4, margin 3 cm, Calibri 11, spasi isi 1,5 (bisa diubah lewat `spasi_isi`).
+- Ringkasan aturan format ada di [`references/aturan-format.md`](references/aturan-format.md).
+- Identitas bawaan pada `SKILL.md` dan contoh adalah milik pemilik repo; ganti nama dan NIM pada spesifikasi JSON bila dipakai orang lain.
