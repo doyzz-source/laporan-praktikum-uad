@@ -6,19 +6,23 @@ Bahan yang bisa diolah: foto, tangkapan layar, file kode, ZIP, serta soal dan ja
 
 ## Hasil Generate
 
-Contoh di bawah dihasilkan dari `references/contoh/spesifikasi.json` dengan skrip di repo ini. File hasilnya ada di [`contoh/hasil/Contoh_Laporan_Praktikum_UAD.docx`](contoh/hasil/Contoh_Laporan_Praktikum_UAD.docx) dan versi PDF-nya di [`contoh/hasil/Contoh_Laporan_Praktikum_UAD.pdf`](contoh/hasil/Contoh_Laporan_Praktikum_UAD.pdf).
+Contoh di bawah adalah laporan nyata hasil generate dengan skill ini: Laporan Praktikum Struktur Data, materi Array Statis, 12 halaman. Isinya meliputi *Pre Test*, hasil praktikum program array statis dengan operasi geser, pembahasan Quiz pengisian array pada posisi pilihan, serta *Post Test* yang menampilkan kode sebelum perbaikan, analisis error dan penyebabnya, kode sesudah perbaikan, dan output perbaikannya. File hasilnya ada di [`contoh/hasil/Laporan_Praktikum_Struktur_Data_Pertemuan_1.docx`](contoh/hasil/Laporan_Praktikum_Struktur_Data_Pertemuan_1.docx) dan versi PDF-nya di [`contoh/hasil/Laporan_Praktikum_Struktur_Data_Pertemuan_1.pdf`](contoh/hasil/Laporan_Praktikum_Struktur_Data_Pertemuan_1.pdf).
 
 ### Sampul
 
-![Contoh sampul laporan praktikum UAD](docs/images/contoh-sampul.png)
+![Contoh sampul Laporan Praktikum Struktur Data materi Array Statis](docs/images/contoh-sampul.png)
 
-### Pre Test dan Hasil Praktikum
+### Hasil Praktikum dan Hasil Eksekusi
 
-![Contoh isi laporan: Pre Test, kode program, dan gambar hasil eksekusi](docs/images/contoh-isi.png)
+![Contoh isi laporan: penjelasan program, hasil eksekusi program array statis, dan awal pembahasan Quiz](docs/images/contoh-isi.png)
 
-### Tabel, Ulasan Praktikum, dan Post Test
+### Post Test Sebelum Perbaikan dan Analisis Error
 
-![Contoh tabel hasil pengujian, Ulasan Praktikum, dan Post Test](docs/images/contoh-post-test.png)
+![Contoh Post Test: ulasan praktikum, kode sebelum perbaikan, dan analisis error beserta penyebabnya](docs/images/contoh-post-test.png)
+
+### Output Sesudah Perbaikan
+
+![Contoh output program Post Test sesudah perbaikan dan ulasan Post Test](docs/images/contoh-output-perbaikan.png)
 
 ## Fitur
 
