@@ -85,3 +85,7 @@ laporan-praktikum-uad/
 - Kertas A4, margin 3 cm, Calibri 11, spasi isi 1,5 (bisa diubah lewat `spasi_isi`).
 - Ringkasan aturan format ada di [`references/aturan-format.md`](references/aturan-format.md).
 - Identitas bawaan pada `SKILL.md` dan contoh adalah milik pemilik repo; ganti nama dan NIM pada spesifikasi JSON bila dipakai orang lain.
+
+## Lisensi
+
+Repo ini open source dengan lisensi [MIT](LICENSE). Bebas dipakai, diubah, dan disebarkan ulang, asalkan pemberitahuan hak cipta dan lisensinya tetap dicantumkan.
